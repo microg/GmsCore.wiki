@@ -1,14 +1,15 @@
 Please review the [Prerequisites](https://github.com/microg/GmsCore/wiki/Prerequisites) and [Helpful Information](https://github.com/microg/GmsCore/wiki/Helpful-Information) before starting installation.
 All files can be found in the [download section](https://github.com/microg/GmsCore/wiki/Downloads) or in the microG F-Droid repository.
 
-1. **Install the apk of microG Services** (see notes at the bottom).
+1. **Install the apk of microG Services.**
+   - See notes at the bottom.
    - If you built *GmsCore* using gradle, you can use ```adb install -r <filename.apk>``` on your computer.
-2. **Install the apk of microG Companion**.
+2. **Install the apk of microG Companion.**
    - If you have the official Play Store installed, skip this step.
-3. **Optionally install the apk of microG Services Framework Proxy**.
+3. **Optionally install the apk of microG Services Framework Proxy.**
    - It is mainly needed just to use the legacy "Device to Cloud Messaging" (C2DM) push messaging system; in most cases you probably won't need it.
    - The _microG Services Framework Proxy_ version does not need to match the _microG Services_ version.
-   - If you have Android >= 15 the normal installation of this component will probably fail, but you can download it on the PC and then install it using:
+   - If you have Android >= 15 the normal installation of this component will probably fail, but you can download it on your computer and then install it using:
      - ```adb install -r --bypass-low-target-sdk-block <filename.apk>```
 4. **Open the microG Settings**, which are available in the launcher now. If you want to use any Google services (Log-In, Cloud Messaging), tick both checkboxes for background services. This is the only supported setup, but you are free to disable them if you like playing with fire. You can also open the UnifiedNlp settings to enable the location backends of your choice.
 5. **Reboot your device**. If you skip this step, everything unwanted is possible.
