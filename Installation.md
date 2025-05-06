@@ -3,8 +3,8 @@ All files can be found in the [download section](https://github.com/microg/GmsCo
 
 1. **Install the apk of microG Services** (see notes at the bottom).
    - If you built *GmsCore* using gradle, you can use ```adb install -r <filename.apk>``` on your computer.
-2. **Install the apk of microG Companion** (or alternatively the official Play Store).
-   - If you have Play Store installed, skip this step.
+2. **Install the apk of microG Companion**.
+   - If you have the official Play Store installed, skip this step.
 3. **Optionally install the apk of microG Services Framework Proxy**.
    - It is mainly needed just to use the legacy "Device to Cloud Messaging" (C2DM) push messaging system; in most cases you probably won't need it.
    - The _microG Services Framework Proxy_ version does not need to match the _microG Services_ version.
