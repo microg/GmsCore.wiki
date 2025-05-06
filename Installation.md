@@ -8,7 +8,7 @@ All files can be found in the [download section](https://github.com/microg/GmsCo
 3. **Optionally install the apk of microG Services Framework Proxy**.
    - It is mainly needed just to use the legacy "Device to Cloud Messaging" (C2DM) push messaging system; in most cases you probably won't need it.
    - The _microG Services Framework Proxy_ version does not need to match the _microG Services_ version.
-   - If you have Android >= 15 the normal installation of this components will probably fail, but you can download it on the PC and then install it using:
+   - If you have Android >= 15 the normal installation of this component will probably fail, but you can download it on the PC and then install it using:
      - ```adb install -r --bypass-low-target-sdk-block <filename.apk>```
 4. **Open the microG Settings**, which are available in the launcher now. If you want to use any Google services (Log-In, Cloud Messaging), tick both checkboxes for background services. This is the only supported setup, but you are free to disable them if you like playing with fire. You can also open the UnifiedNlp settings to enable the location backends of your choice.
 5. **Reboot your device**. If you skip this step, everything unwanted is possible.
