@@ -2,7 +2,7 @@ Please review the [Prerequisites](https://github.com/microg/GmsCore/wiki/Prerequ
 All files can be found in the [download section](https://github.com/microg/GmsCore/wiki/Downloads) or in the microG F-Droid repository.
 
 1. **Install the apk of microG Services** (see notes at the bottom).
-   - If you built *GmsCore* using gradle, you can use ```adb install <filename.apk>``` on your computer.
+   - If you built *GmsCore* using gradle, you can use ```adb install -r <filename.apk>``` on your computer.
 2. **Install the apk of microG Companion** (or alternatively the official Play Store).
    - If you have Play Store installed, skip this step.
 3. **Optionally install the apk of microG Services Framework Proxy**.
