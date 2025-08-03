@@ -1,4 +1,4 @@
-You need a ROM that supports signature spoofing. Some custom ROMs are patched to support signature spoofing out of the box, however most ROMs will require a patch or a Xposed module. Please ask your ROM developer if unsure.
+You need a ROM that supports signature spoofing. Most custom ROMs include support for signature spoofing out of the box, however some ROMs will require a patch or a Xposed module. Please ask your ROM developer if unsure.
 
 The following ROMs have out-of-box support for signature spoofing.
 * [AospExtended](https://github.com/aospextended): Must be enabled in Settings > Apps > Advanced (gear icon) > App Permissions > Spoof package signature
