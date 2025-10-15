@@ -1,21 +1,27 @@
 ## microG F-Droid repository
+
 **Stable** and **preview** updates are provided through the [microG F-Droid repository][1].
 
 You can use the following QR-Code to add the repository to F-Droid on your phone:
 
 <!-- Original URL of the QR code: https://microg.org/fdroid/repo/index.png -->
+
 [<img alt="microG F-Droid repo" src="https://github.com/user-attachments/assets/a18f7116-6375-4eb9-be27-a3513a61babe" width="160">][1]
 
 [1]: https://microg.org/fdroid/repo?fingerprint=9BD06727E62796C0130EB6DAB39B73157451582CBD138E86C468ACC395D14165
 
 ## Single file downloads
+
 As microG apps are in rapid development, please consider using the F-Droid repository to always have the newest version. If you know what you are doing, you can find links to APKs below.
 
 ### microG Services (GmsCore)
+
 Official releases: [GitHub release page](https://github.com/microg/GmsCore/releases/latest) and [download website](https://microg.org/dl/)
 
 ### microG Companion (FakeStore)
+
 Official releases: [GitHub release page](https://github.com/microg/GmsCore/releases/latest) and [download website](https://microg.org/dl/)
 
 ### microG Services Framework Proxy (GsfProxy)
+
 Official releases: [Github release page](https://github.com/microg/GsfProxy/releases/latest) and [download website](https://microg.org/dl/)
