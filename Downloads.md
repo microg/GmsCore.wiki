@@ -1,5 +1,5 @@
 ## microG F-Droid repository
-**Stable** and **preview** updates are provided through the [microG F-Droid repository](https://microg.org/fdroid/).
+**Stable** and **preview** updates are provided through the [microG F-Droid repository](https://microg.org/fdroid/repo?fingerprint=9BD06727E62796C0130EB6DAB39B73157451582CBD138E86C468ACC395D14165).
 
 You can use the following QR-Code to add the repository to F-Droid on your phone:
 
