@@ -24,4 +24,4 @@ Official releases: [GitHub release page](https://github.com/microg/GmsCore/relea
 
 ### microG Services Framework Proxy (GsfProxy)
 
-Official releases: [Github release page](https://github.com/microg/GsfProxy/releases/latest) and [download website](https://microg.org/dl/)
+Official releases: [Github release page](https://github.com/microg/GsfProxy/releases/latest)
