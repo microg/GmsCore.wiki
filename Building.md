@@ -20,7 +20,7 @@ To build _GmsCore_, execute in your cloned directory
 touch local.properties
 ./gradlew build
 ```
-Gradle will tell you about which Android SDK packages are missing. UnifiedNLP will require one more dependency (see https://github.com/microg/android_packages_apps_UnifiedNlp/blob/master/unifiednlp-compat/build.gradle). Install them using `$ANDROID_SDK_PATH/tools/bin/sdkmanager "platforms;android-27" "platforms;android-28" "build-tools;29.0.2"`. 
+Gradle will tell you about which Android SDK packages are missing. UnifiedNLP will require one more dependency (see https://github.com/microg/UnifiedNlp/blob/HEAD/build.gradle). Install them using `$ANDROID_SDK_PATH/tools/bin/sdkmanager "platforms;android-27" "platforms;android-28" "build-tools;29.0.2"`. 
 
 If you run out of memory while building, raise the limit by adding for example `org.gradle.jvmargs=-Xmx2048m -XX:+HeapDumpOnOutOfMemoryError` to `gradle.properties`
 
